@@ -115,7 +115,7 @@ padding: 0 2rem;
 
 .hero-section .introduction h1{
     color: var(--text-primary);
-    font-size: 2.5rem;
+    font-size: 4.3rem;
     font-family: "NTR", sans-serif;
     font-weight: 600;
     font-style: normal;
@@ -166,4 +166,76 @@ padding: 0 2rem;
     background-color: var(--accent-mint);
     color: var(--bg-primary);
     transform: translateY(-2px);
+}
+
+html{
+    scrool-behavior: smooth;
+}
+
+.hero-section{
+    scroll-margin-top: 80px;
+}
+
+.about-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 50vh;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 4rem;
+    padding: 0 2rem;
+}
+
+.about-section .about-content h2{
+     color: var(--text-primary);
+    font-size: 3.0rem;
+    font-family: "NTR", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.about-section .about-content p{
+    color: var(--text-secondary);
+    font-size: 1.3rem;
+    line-height: 1.5;
+    font-family: "NTR", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 0.02rem;
+    max-width: 650px;
+}
+
+.about-section .about-content hr{
+    border: 1px solid var(--accent-mint);
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-section .about-content .about-title {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    white-space: nowrap;
+    margin-bottom: 1rem;
+}
+
+.about-section .about-content .about-title::after {
+    content: "";
+    display: block;
+    height: 1px;
+    width: 240px; /* or flex: 1; max-width: 300px; */
+    background-color: rgba(87, 160, 143, 0.25);
+    opacity: 0.9;
+}
+
+.tech-subtitle {
+    color: var(--text-secondary);
+    font-size: 1.3rem;
+    font-family: "NTR", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 1rem;
 }

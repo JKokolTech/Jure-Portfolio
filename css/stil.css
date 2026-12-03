@@ -254,3 +254,10 @@ body {
         gap: 2rem;
     }
 }
+
+.picture2 img{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20%;
+}

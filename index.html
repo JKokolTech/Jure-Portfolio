@@ -69,6 +69,35 @@
         </div>
     </section>
 
+  <div class="v-tabs-container">
+  <div class="v-tab-menu">
+    <button class="v-btn active" onclick="openVTab(event, 'OrkaIT')">OrkaIT Support</button>
+    <button class="v-btn" onclick="openVTab(event, 'Triglav')">Zavarovalnica Triglav Q&A / Developer</button>
+    <button class="v-btn" onclick="openVTab(event, 'GMT')">GMT d.o.o. Website Developer</button>
+    <button class="v-btn" onclick="openVTab(event, 'SoloProjects')">Projects</button>
+  </div>
+
+  <div class="v-tab-content">
+    <div id="devorka" class="v-content active">
+      <h2>Orka IT</h2>
+      <p>Manage your public information and bio.</p>
+    </div>
+    <div id="devtriglav" class="v-content">
+      <h2>Q&A Developer</h2>
+      <p>Update your password and 2FA methods.</p>
+    </div>
+    <div id="devgmt" class="v-content">
+      <h2>web developer</h2>
+      <p>Choose what updates you want to receive.</p>
+    </div>
+    <div id="devsolo" class="v-content">
+      <h2>Solo Projects</h2>
+      <p>Review your invoices and billing history.</p>
+    </div>
+  </div>
+</div>
+
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
